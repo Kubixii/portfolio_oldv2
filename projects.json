@@ -2,79 +2,79 @@
     {
         "id": 0,
         "title": {
-            "pl": "Hangman",
-            "en": "Hangman"
+            "pl": "Lorem",
+            "en": "ee"
         },
         "description": {
-            "pl": "Pierwszy mini projekt wykonany w React.js. Stworzony na bardzo wczesnym etapie mojej przygody.",
-            "en": "First mini project using React.js. Made at an early stage of my journey."
+            "pl": "Lorem ipsum ea aspernatur beatae optio, itaque, nesciunt nam quos consequatur!",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/kubixii.github.io_hangman_.png",
-        "link": "https://github.com/Kubixii/hangman"
+        "image": "http://via.placeholder.com/640x360",
+        "link": ""
     },
     {
         "id": 1,
         "title": {
-            "pl": "Analog Clock",
-            "en": "Analog Clock"
+            "pl": "Ipsum",
+            "en": "aaaa"
         },
         "description": {
-            "pl": "Nazwa mówi sama za siebie. Komponent analogowego zegara",
-            "en": "The name speaks for itself. Component with an analog clock"
+            "pl": "Ipsum",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/kubixii.github.io_analog_clock_.png",
-        "link": "https://github.com/Kubixii/analog_clock"
+        "image": "http://via.placeholder.com/640x360",
+        "link": ""
     },
     {
         "id": 2,
         "title": {
-            "pl": "Mini projekty i zagadnienia",
-            "en": "Mini projects and topics"
+            "pl": "Dolor",
+            "en": "ee"
         },
         "description": {
-            "pl": "Zagadnienia które poruszałem przy nauce Reacta",
-            "en": "Topics I have addressed while learning React"
+            "pl": "Dolor",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/default-placeholder.png",
-        "link": "https://github.com/Kubixii/React"
+        "image": "http://via.placeholder.com/640x360",
+        "link": ""
     },
     {
         "id": 3,
         "title": {
-            "pl": "Prosta strona z kursami",
-            "en": "Basic Internet Courses"
+            "pl": "Dolor",
+            "en": "fff"
         },
         "description": {
-            "pl": "Końcowy projekt kursu Reacta",
-            "en": "Final project of a React course"
+            "pl": "Dolor",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/default-placeholder.png",
-        "link": "https://github.com/Kubixii/Basic-Internet-Courses-project"
+        "image": "http://via.placeholder.com/640x360",
+        "link": ""
     },
     {
         "id": 4,
         "title": {
-            "pl": "Poprzednie portfolio",
-            "en": "Previous portfolio"
+            "pl": "Dolor",
+            "en": "dsfsd"
         },
         "description": {
-            "pl": "Poprzednie portfolio wykonane rok wcześniej od obecnego",
-            "en": "Previous portfolio made a year prior to this one"
+            "pl": "Dolor",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/default-placeholder.png",
-        "link": "https://github.com/Kubixii/portfolio_old"
+        "image": "http://via.placeholder.com/640x360",
+        "link": "sd"
     },
-        {
+    {
         "id": 5,
         "title": {
-            "pl": "Aplikacja do chatu",
-            "en": "Chat app"
+            "pl": "Dolor",
+            "en": "ds"
         },
         "description": {
-            "pl": "Aplikacja do chatu stworzona w React.js oraz przy użyciu Socket.io. Pierwsze spotkanie z Socket.io.",
-            "en": "A chat application developed in React.js and using Socket.io. First encounter with Socket.io."
+            "pl": "Dolor",
+            "en": "ggggg"
         },
-        "image": "https://raw.githubusercontent.com/Kubixii/portfolio/gh-pages/images/chatApp.png",
-        "link": "https://github.com/Kubixii/chatApp"
+        "image": "http://via.placeholder.com/640x360",
+        "link": ""
     }
 ]
